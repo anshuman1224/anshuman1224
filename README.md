@@ -35,19 +35,23 @@ Hey, I'm **Anshuman Singh**.
 ---
 
 
+
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anshuman1224&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img src="https://github-readme-stats.vercel.app/api?username=anshuman1224&show_icons=true&theme=github_dark&hide_border=true" width="100%" alt="GitHub Stats"/>
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshuman1224&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=8957e5&text_color=c9d1d9"/>
+<img src="https://streak-stats.demolab.com?user=anshuman1224&theme=github-dark-blue&hide_border=true" width="100%" alt="GitHub Streak"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=anshuman1224&theme=github-dark-blue&hide_border=true&background=0D1117"/>
+<br/>
+
+<img src="https://ghchart.rshah.org/58A6FF/anshuman1224" width="100%" alt="Contribution Graph"/>
 
 </div>
+
 
 
 ## 🤝 Connect With Me
