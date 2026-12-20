@@ -34,23 +34,6 @@ Hey, I'm **Anshuman Singh**.
 
 ---
 
-
-
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=anshuman1224&show_icons=true&theme=github_dark&hide_border=true" width="100%"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=anshuman1224&theme=github-dark-blue&hide_border=true" width="100%"/>
-
-</div>
-
-
-
 ## 🤝 Connect With Me
 
 <div align="center">
