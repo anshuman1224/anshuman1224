@@ -5,7 +5,7 @@
 
 ### Computer Science Student | Developer in Progress
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Learning+%7C+Building+%7C+Improving;DSA+Enthusiast;Turning+coffee+into+code." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Learning+%7C+Building+%7C+Improving;DSA;Turning+coffee+into+code." />
 
 </div>
 
